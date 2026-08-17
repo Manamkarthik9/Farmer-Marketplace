@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">🌾 Farmer Marketplace</div>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/market-rates">Market Rates</a>
+        <a href="/prediction">Prediction</a>
+        <a href="/weather">Weather</a>
+        <a href="/buyers">Buyers</a>
+    </nav>
+
+</header>
+
+
+<section class="page-section">
+
+    <h1>🌦️ Weather Information</h1>
+
+    <p class="subtitle">
+        Weather conditions can affect crop production and market prices.
+    </p>
+
+
+    <div class="weather-main">
+
+        <div class="weather-icon">
+            ☀️
+        </div>
+
+        <h2>Guntur</h2>
+
+        <div class="temperature">
+            32°C
+        </div>
+
+        <p>Partly Cloudy</p>
+
+    </div>
+
+
+    <div class="weather-grid">
+
+        <div class="info-box">
+            <h3>🌧️ Rain</h3>
+            <p>20% Chance</p>
+        </div>
+
+        <div class="info-box">
+            <h3>💧 Humidity</h3>
+            <p>65%</p>
+        </div>
+
+        <div class="info-box">
+            <h3>💨 Wind</h3>
+            <p>14 km/h</p>
+        </div>
+
+        <div class="info-box">
+            <h3>🌡️ Temperature</h3>
+            <p>32°C</p>
+        </div>
+
+    </div>
+
+
+    <div class="weather-advice">
+
+        <h2>🌱 Farmer Advice</h2>
+
+        <p>
+            Current conditions are suitable for normal agricultural activity.
+            Weather conditions may affect crop supply and future prices.
+        </p>
+
+    </div>
+
+
+    <p class="warning">
+        Weather information shown here is sample data for the current website version.
+    </p>
+
+</section>
+
+
+<footer>
+
+    <p>🌾 Farmer Marketplace</p>
+
+</footer>
+
+</body>
+
+</html>

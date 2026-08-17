@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Price Prediction</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">🌾 Farmer Marketplace</div>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/market-rates">Market Rates</a>
+        <a href="/prediction">Prediction</a>
+        <a href="/weather">Weather</a>
+        <a href="/buyers">Buyers</a>
+    </nav>
+
+</header>
+
+
+<section class="page-section">
+
+    <h1>🔮 Crop Price Prediction</h1>
+
+    <p class="subtitle">
+        Estimated future prices based on current demo market trends.
+    </p>
+
+
+    <div class="prediction-grid">
+
+        {% for name, crop in crops.items() %}
+
+        <div class="prediction-card">
+
+            <div class="crop-icon">
+                {{ crop.icon }}
+            </div>
+
+            <h2>{{ name }}</h2>
+
+            <p>Current Price</p>
+
+            <h3>
+                ₹{{ "{:,}".format(crop.price) }} / Quintal
+            </h3>
+
+            <hr>
+
+            <p>Next 7 Days</p>
+
+            <strong>
+                {{ crop.prediction_7 }}
+            </strong>
+
+            <p>Next 30 Days</p>
+
+            <strong>
+                {{ crop.prediction_30 }}
+            </strong>
+
+            <div class="trend">
+                {{ crop.trend }}
+            </div>
+
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+    <p class="warning">
+        ⚠️ Predictions are estimates only and are not guaranteed prices.
+    </p>
+
+</section>
+
+
+<footer>
+    <p>🌾 Farmer Marketplace</p>
+    <p>Helping Farmers Make Better Decisions</p>
+</footer>
+
+</body>
+</html>

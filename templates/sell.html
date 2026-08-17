@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sell Your Crop</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">🌾 Farmer Marketplace</div>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/market-rates">Market Rates</a>
+        <a href="/prediction">Prediction</a>
+        <a href="/weather">Weather</a>
+        <a href="/buyers">Buyers</a>
+    </nav>
+
+</header>
+
+
+<section class="page-section">
+
+    <h1>🛒 Sell Your Crop</h1>
+
+    <p class="subtitle">
+        Connect directly with buyers and find better selling opportunities.
+    </p>
+
+
+    <div class="sell-form">
+
+        <label>Crop Name</label>
+
+        <select>
+
+            <option>Rice</option>
+            <option>Chilli</option>
+            <option>Tomato</option>
+            <option>Onion</option>
+            <option>Maize</option>
+            <option>Groundnut</option>
+
+        </select>
+
+
+        <label>Quantity (Quintals)</label>
+
+        <input type="number"
+               placeholder="Enter quantity">
+
+
+        <label>Expected Price / Quintal</label>
+
+        <input type="number"
+               placeholder="Enter expected price">
+
+
+        <label>Location</label>
+
+        <input type="text"
+               placeholder="Village / District">
+
+
+        <label>Additional Information</label>
+
+        <textarea
+            placeholder="Describe your crop..."></textarea>
+
+
+        <button>
+            List My Crop
+        </button>
+
+    </div>
+
+</section>
+
+
+<footer>
+
+    <p>🌾 Farmer Marketplace</p>
+
+</footer>
+
+</body>
+
+</html>

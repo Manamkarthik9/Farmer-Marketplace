@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Farmer Marketplace</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            🌾 Farmer Marketplace
+        </div>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="#">Market Rates</a>
+            <a href="#">Prediction</a>
+            <a href="#">Weather</a>
+            <a href="#">Login</a>
+            <a href="/profit-calculator"></a>
+            <a href="/sell">
+    <button>🛒 Sell Your Crop</button>
+</a>
+            <a href="/buyers">
+    <button>🤝 Find Buyers</button>
+</a>
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <h1>
+                రైతుకు సరైన ధరే<br>
+                మా లక్ష్యం 🌾
+            </h1>
+
+            <p>
+                Know today's crop prices, understand future price trends,
+                calculate your profit and find better buyers.
+            </p>
+
+            <button>
+                🌾 Check Crop Prices
+            </button>
+
+        </div>
+
+        <div class="hero-icon">
+            👨‍🌾
+        </div>
+
+    </section>
+
+
+    <!-- Features -->
+    <section class="features">
+
+        <h2>What do you want to know?</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="icon">💰</div>
+                <h3>Current Market Rates</h3>
+                <p>
+                    Check today's price of your crop.
+                </p>
+                <button>View Rates</button>
+            </div>
+
+
+            <div class="card">
+                <div class="icon">🔮</div>
+                <h3>Future Price Prediction</h3>
+                <p>
+                    See estimated future price trends.
+                </p>
+                <button>Check Prediction</button>
+            </div>
+
+
+            <div class="card">
+                <div class="icon">🌦️</div>
+                <h3>Weather</h3>
+                <p>
+                    Check weather conditions affecting crops.
+                </p>
+                <button>View Weather</button>
+            </div>
+
+
+            <div class="card">
+                <div class="icon">🧮</div>
+                <h3>Profit Calculator</h3>
+                <p>
+                    Calculate your production cost and profit.
+                </p>
+                <button>Calculate Profit</button>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>🌾 Farmer Marketplace</p>
+        <p>Helping Farmers Find Better Opportunities</p>
+    </footer>
+
+</body>
+
+</html>

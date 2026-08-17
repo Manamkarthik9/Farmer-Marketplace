@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Market Rates - Farmer Marketplace</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo">
+            🌾 Farmer Marketplace
+        </div>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="/market-rates">Market Rates</a>
+            <a href="#">Prediction</a>
+            <a href="#">Weather</a>
+        </nav>
+
+    </header>
+
+
+    <section class="market-section">
+
+        <h1>💰 Today's Market Rates</h1>
+
+        <p class="subtitle">
+            Check the current sample market prices of different crops.
+        </p>
+
+
+        <div class="search-box">
+
+            <input type="text"
+                   placeholder="🔍 Search your crop...">
+
+            <button>Search</button>
+
+        </div>
+
+
+        <div class="crop-grid">
+
+
+            <!-- Rice -->
+
+            <div class="crop-card">
+
+                <div class="crop-icon">🌾</div>
+
+                <h2>Rice</h2>
+
+                <p>Market: Guntur</p>
+
+                <h3>₹2,400 / Quintal</h3>
+
+                <span class="up">
+                    📈 +₹100
+                </span>
+
+                <button>View Details</button>
+
+            </div>
+
+
+            <!-- Chilli -->
+
+            <div class="crop-card">
+
+                <div class="crop-icon">🌶️</div>
+
+                <h2>Chilli</h2>
+
+                <p>Market: Guntur</p>
+
+                <h3>₹18,500 / Quintal</h3>
+
+                <span class="up">
+                    📈 +₹700
+                </span>
+
+                <button>View Details</button>
+
+            </div>
+
+
+            <!-- Tomato -->
+
+            <div class="crop-card">
+
+                <div class="crop-icon">🍅</div>
+
+                <h2>Tomato</h2>
+
+                <p>Market: Kurnool</p>
+
+                <h3>₹2,800 / Quintal</h3>
+
+                <span class="down">
+                    📉 -₹200
+                </span>
+
+                <button>View Details</button>
+
+            </div>
+
+
+            <!-- Onion -->
+
+            <div class="crop-card">
+
+                <div class="crop-icon">🧅</div>
+
+                <h2>Onion</h2>
+
+                <p>Market: Kurnool</p>
+
+                <h3>₹2,200 / Quintal</h3>
+
+                <span class="stable">
+                    ➡️ Stable
+                </span>
+
+                <button>View Details</button>
+
+            </div>
+
+
+            <!-- Maize -->
+
+            <div class="crop-card">
+
+                <div class="crop-icon">🌽</div>
+
+                <h2>Maize</h2>
+
+                <p>Market: Vijayawada</p>
+
+                <h3>₹2,100 / Quintal</h3>
+
+                <span class="up">
+                    📈 +₹80
+                </span>
+
+                <button>View Details</button>
+
+            </div>
+
+
+            <!-- Groundnut -->
+
+            <div class="crop-card">
+
+                <div class="crop-icon">🥜</div>
+
+                <h2>Groundnut</h2>
+
+                <p>Market: Anantapur</p>
+
+                <h3>₹6,200 / Quintal</h3>
+
+                <span class="up">
+                    📈 +₹150
+                </span>
+
+                <button>View Details</button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <footer>
+
+        <p>🌾 Farmer Marketplace</p>
+
+        <p>Helping Farmers Find Better Market Opportunities</p>
+
+    </footer>
+
+</body>
+
+</html>
